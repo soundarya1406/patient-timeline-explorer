@@ -1,0 +1,259 @@
+{
+ "gemini:gemini-3.5-flash-lite": {
+  "P3": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.75,
+   "kinds": {
+    "peak": [
+     1,
+     1
+    ],
+    "latest_abnormal": [
+     2,
+     2
+    ],
+    "trough": [
+     1,
+     1
+    ]
+   }
+  },
+  "P6": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 0.2857142857142857,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.5,
+   "kinds": {
+    "peak": [
+     1,
+     1
+    ],
+    "latest_abnormal": [
+     1,
+     1
+    ],
+    "med_stop": [
+     0,
+     10
+    ],
+    "acute_event": [
+     2,
+     2
+    ]
+   }
+  },
+  "S03": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 0.8,
+   "note_only_recall": 1.0,
+   "absent_hits": [],
+   "coverage": 0.2,
+   "kinds": {
+    "peak": [
+     2,
+     2
+    ],
+    "latest_abnormal": [
+     0,
+     1
+    ],
+    "acute_event": [
+     1,
+     1
+    ],
+    "note_only": [
+     1,
+     1
+    ]
+   }
+  },
+  "S06": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.5,
+   "kinds": {
+    "peak": [
+     1,
+     1
+    ],
+    "dose_change": [
+     1,
+     1
+    ],
+    "med_stop": [
+     1,
+     1
+    ],
+    "acute_event": [
+     1,
+     1
+    ]
+   }
+  },
+  "S09": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 1.0,
+   "kinds": {
+    "med_stop": [
+     1,
+     1
+    ],
+    "acute_event": [
+     1,
+     1
+    ]
+   }
+  },
+  "S15": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 0.8333333333333334,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.5,
+   "kinds": {
+    "peak": [
+     2,
+     3
+    ],
+    "latest_abnormal": [
+     2,
+     2
+    ],
+    "trough": [
+     1,
+     1
+    ]
+   }
+  },
+  "S18": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.8,
+   "kinds": {
+    "peak": [
+     2,
+     2
+    ],
+    "latest_abnormal": [
+     2,
+     2
+    ]
+   }
+  },
+  "S21": {
+   "n": 6,
+   "verified": 6,
+   "uncited": 0,
+   "types": {},
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.3333333333333333,
+   "kinds": {
+    "trough": [
+     1,
+     1
+    ],
+    "dose_change": [
+     1,
+     1
+    ],
+    "acute_event": [
+     1,
+     1
+    ]
+   }
+  },
+  "S24": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.6666666666666666,
+   "kinds": {
+    "trough": [
+     1,
+     1
+    ],
+    "med_stop": [
+     1,
+     1
+    ],
+    "acute_event": [
+     1,
+     1
+    ]
+   }
+  },
+  "S27": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.6666666666666666,
+   "kinds": {
+    "peak": [
+     1,
+     1
+    ]
+   }
+  },
+  "S30": {
+   "n": 7,
+   "verified": 5,
+   "uncited": 0,
+   "types": {
+    "invented record": 1,
+    "unsupported detail": 1
+   },
+   "recall": 1.0,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.5,
+   "kinds": {
+    "trough": [
+     1,
+     1
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+.env
+.DS_Store
+node_modules/
+__pycache__/
+data/llm_cache/
+__pycache__/
+**/__pycache__/
+*.py[cod]

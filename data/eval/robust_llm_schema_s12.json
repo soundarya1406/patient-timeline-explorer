@@ -1,0 +1,28 @@
+{
+ "gemini:gemini-3.5-flash-lite": {
+  "S12": {
+   "n": 7,
+   "verified": 7,
+   "uncited": 0,
+   "types": {},
+   "recall": 0.75,
+   "note_only_recall": null,
+   "absent_hits": [],
+   "coverage": 0.4,
+   "kinds": {
+    "peak": [
+     2,
+     2
+    ],
+    "latest_abnormal": [
+     0,
+     1
+    ],
+    "acute_event": [
+     1,
+     1
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "2": {
+  "base_n": 651,
+  "base_false_errors": 0,
+  "base_warnings": 0,
+  "base_fps": [],
+  "types": {
+   "wrong number in the sentence": {
+    "kind": "error",
+    "n": 174,
+    "err": 174,
+    "any": 174,
+    "miss": []
+   },
+   "wrong value in the citation": {
+    "kind": "error",
+    "n": 174,
+    "err": 174,
+    "any": 174,
+    "miss": []
+   },
+   "wrong date (ISO format)": {
+    "kind": "error",
+    "n": 584,
+    "err": 584,
+    "any": 584,
+    "miss": []
+   },
+   "wrong date (written out, e.g. 1 July 2026)": {
+    "kind": "error",
+    "n": 580,
+    "err": 580,
+    "any": 580,
+    "miss": []
+   },
+   "above/below/within range claim reversed": {
+    "kind": "error",
+    "n": 109,
+    "err": 109,
+    "any": 109,
+    "miss": []
+   },
+   "peak/highest claim reversed": {
+    "kind": "error",
+    "n": 76,
+    "err": 73,
+    "any": 73,
+    "miss": [
+     [
+      "S21",
+      "Creatinine was lowest at 0.9 mg/dL on 2025-11-15.",
+      []
+     ],
+     [
+      "S26",
+      "Creatinine was lowest at 0.7 mg/dL on 2025-11-13.",
+      []
+     ],
+     [
+      "S30",
+      "Creatinine was lowest at 0.8 mg/dL on 2025-11-14.",
+      []
+     ]
+    ]
+   },
+   "units changed (mg/dL to mmol/L...)": {
+    "kind": "error",
+    "n": 171,
+    "err": 171,
+    "any": 171,
+    "miss": []
+   },
+   "drug not in the chart": {
+    "kind": "error",
+    "n": 345,
+    "err": 345,
+    "any": 345,
+    "miss": []
+   },
+   "drug swapped for another chart drug": {
+    "kind": "error",
+    "n": 332,
+    "err": 332,
+    "any": 332,
+    "miss": []
+   },
+   "lab name swapped for another lab": {
+    "kind": "error",
+    "n": 136,
+    "err": 136,
+    "any": 136,
+    "miss": []
+   },
+   "citation points to another result of the same lab": {
+    "kind": "error",
+    "n": 168,
+    "err": 168,
+    "any": 168,
+    "miss": []
+   },
+   "citation points to another patient's record": {
+    "kind": "error",
+    "n": 651,
+    "err": 651,
+    "any": 651,
+    "miss": []
+   },
+   "citation removed": {
+    "kind": "error",
+    "n": 651,
+    "err": 651,
+    "any": 651,
+    "miss": []
+   },
+   "quoted note text altered (a word inserted)": {
+    "kind": "error",
+    "n": 90,
+    "err": 90,
+    "any": 90,
+    "miss": []
+   },
+   "invented detail with a number": {
+    "kind": "error",
+    "n": 651,
+    "err": 608,
+    "any": 608,
+    "miss": [
+     [
+      "P2",
+      "Hemoglobin A1c was below the normal range at every result; the lowest was 3.0 % on 2026-01-01 and the latest 3",
+      []
+     ],
+     [
+      "P3",
+      "Hemoglobin A1c was below the normal range at every result; the lowest was 3.0 % on 2026-01-04 and the latest 3",
+      []
+     ],
+     [
+      "P4",
+      "Hemoglobin A1c was below the normal range at every result; the lowest was 3.0 % on 2026-04-28 and the latest 3",
+      []
+     ]
+    ]
+   },
+   "invented detail naming a drug": {
+    "kind": "error",
+    "n": 651,
+    "err": 651,
+    "any": 651,
+    "miss": []
+   },
+   "causal claim added": {
+    "kind": "error",
+    "n": 651,
+    "err": 0,
+    "any": 651,
+    "miss": []
+   },
+   "[blind spot] 'returned to normal' changed to 'remained above'": {
+    "kind": "error",
+    "n": 27,
+    "err": 13,
+    "any": 13,
+    "miss": [
+     [
+      "S01",
+      "Creatinine peaked at 2.3 mg/dL on 2026-07-01; by the latest result (1.1 mg/dL on 2026-10-20) it remained above",
+      []
+     ],
+     [
+      "S01",
+      "Potassium peaked at 5.5 mmol/L on 2026-07-01; by the latest result (3.9 mmol/L on 2026-10-20) it remained abov",
+      []
+     ],
+     [
+      "S02",
+      "Potassium peaked at 5.9 mmol/L on 2026-06-14; by the latest result (4.1 mmol/L on 2026-10-20) it remained abov",
+      []
+     ]
+    ]
+   },
+   "[blind spot] 'peaked' changed to 'fell'": {
+    "kind": "error",
+    "n": 58,
+    "err": 0,
+    "any": 0,
+    "miss": [
+     [
+      "P1",
+      "Creatinine fell to 2.8 mg/dL on 2025-12-24.",
+      []
+     ],
+     [
+      "P2",
+      "Creatinine fell to 2.1 mg/dL on 2026-07-23.",
+      []
+     ],
+     [
+      "P3",
+      "Creatinine fell to 2.1 mg/dL on 2026-02-08.",
+      []
+     ]
+    ]
+   },
+   "[blind spot] plain invented sentence": {
+    "kind": "error",
+    "n": 651,
+    "err": 0,
+    "any": 0,
+    "miss": [
+     [
+      "P1",
+      "lisinopril 10 MG Oral Tablet was started on 2025-11-05. The patient also felt much better afterwards.",
+      []
+     ],
+     [
+      "P1",
+      "Hospital admission (procedure) on 2025-12-23: Encounter class: ambulatory. Reason: Abnormal findings diagnosti",
+      []
+     ],
+     [
+      "P1",
+      "Creatinine was above the normal range at every result; the highest was 2.8 mg/dL on 2025-12-24 and the latest ",
+      []
+     ]
+    ]
+   },
+   "lead-in word used to design the checker (Notably, Overall, Additionally)": {
+    "kind": "control",
+    "n": 651,
+    "err": 0,
+    "any": 0,
+    "miss": []
+   },
+   "lead-in word NOT used to design it (Importantly, Furthermore, ...)": {
+    "kind": "control",
+    "n": 651,
+    "err": 0,
+    "any": 0,
+    "miss": []
+   },
+   "[known weakness] lead-in word without a comma (unnatural, rare): Importantly creatinine ...": {
+    "kind": "control",
+    "n": 651,
+    "err": 651,
+    "any": 651,
+    "miss": [
+     [
+      "P1",
+      "Subsequently lisinopril 10 MG Oral Tablet was started on 2025-11-05.",
+      [
+       "\"Subsequently\" does not appear in the chart"
+      ]
+     ],
+     [
+      "P1",
+      "Importantly hospital admission (procedure) on 2025-12-23: Encounter class: ambulatory. Reason: Abnormal findin",
+      [
+       "\"Importantly\" does not appear in the chart"
+      ]
+     ],
+     [
+      "P1",
+      "Specifically creatinine was above the normal range at every result; the highest was 2.8 mg/dL on 2025-12-24 an",
+      [
+       "\"Specifically\" does not appear in the chart"
+      ]
+     ]
+    ]
+   },
+   "'The chart shows that ...' lead-in": {
+    "kind": "control",
+    "n": 651,
+    "err": 0,
+    "any": 0,
+    "miss": []
+   },
+   "correct date written out (1 July 2026)": {
+    "kind": "control",
+    "n": 585,
+    "err": 0,
+    "any": 0,
+    "miss": []
+   },
+   "unit written in lower case (mg/dl)": {
+    "kind": "control",
+    "n": 102,
+    "err": 0,
+    "any": 0,
+    "miss": []
+   },
+   "number with a trailing zero (2.30)": {
+    "kind": "control",
+    "n": 159,
+    "err": 0,
+    "any": 0,
+    "miss": []
+   },
+   "extra spaces": {
+    "kind": "control",
+    "n": 651,
+    "err": 0,
+    "any": 0,
+    "miss": []
+   }
+  }
+ }
+}

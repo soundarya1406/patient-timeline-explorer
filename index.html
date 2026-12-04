@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Patient Timeline Explorer</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<h1>Patient timeline explorer</h1>
+<span class="pt" id="pt"></span>
+<select id="psel" aria-label="Patient"></select>
+<div class="seg" role="group" aria-label="View"><button id="vT" aria-pressed="true">Timeline</button><button id="vC" aria-pressed="false">Course</button><button id="vL" aria-pressed="false">List</button><button id="vH" aria-pressed="false">Handover</button><button id="vB" aria-pressed="false">Belief network</button></div>
+<button class="b" id="stBtn" hidden>Study mode</button>
+<button class="b" id="dl">Download log (CSV)</button>
+</header>
+<section class="panel" id="banner" style="margin:16px 20px 0"></section>
+<main>
+<div class="col"><section class="panel" id="left"></section>
+<div class="panel" id="det" style="margin-top:16px" aria-live="polite"><h2>Record details</h2><p class="pt">Select a point, bar, triangle or square on the timeline, or a citation in the summary, to see the record here.</p></div></div>
+<aside>
+<div class="panel" id="task" style="margin-bottom:16px;display:none"></div>
+<div class="panel" id="sumP" style="margin-bottom:16px"></div>
+<div class="panel" id="annP" style="margin-bottom:16px"></div>
+</aside>
+</main>
+<script src="data/dataset_v2.js"></script>
+<script src="data/bn_model.js"></script>
+<script src="bn.js"></script>
+<script src="app.js"></script></body></html>

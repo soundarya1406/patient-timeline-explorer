@@ -1,0 +1,1609 @@
+[
+ {
+  "id": "P1",
+  "name": "Synthetic patient A (68, F)",
+  "dx": "Hypertension, type 2 diabetes, CKD stage 2",
+  "records": [
+   {
+    "id": "CR1",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2025-11-12",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR2",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-01-14",
+    "value": 1.1,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR3",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-03-10",
+    "value": 1.1,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR4",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-05-12",
+    "value": 1.3,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR5",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-07-08",
+    "value": 1.6,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR6",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-08-12",
+    "value": 1.8,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR7",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-09-15",
+    "value": 1.7,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR8",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-10-20",
+    "value": 1.4,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "K1",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2025-11-12",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K2",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-01-14",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K3",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-03-10",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K4",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-05-12",
+    "value": 4.8,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K5",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-07-08",
+    "value": 5.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K6",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-08-12",
+    "value": 5.6,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K7",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-09-15",
+    "value": 5.2,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K8",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-10-20",
+    "value": 4.7,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "M1",
+    "type": "med",
+    "name": "Lisinopril",
+    "dose": "10 mg daily",
+    "date": "2025-11-15",
+    "end": "2026-05-10"
+   },
+   {
+    "id": "M2",
+    "type": "med",
+    "name": "Lisinopril",
+    "dose": "20 mg daily",
+    "date": "2026-05-10",
+    "end": null
+   },
+   {
+    "id": "M3",
+    "type": "med",
+    "name": "Ibuprofen",
+    "dose": "400 mg as needed",
+    "date": "2026-06-20",
+    "end": "2026-08-05"
+   },
+   {
+    "id": "M4",
+    "type": "med",
+    "name": "Spironolactone",
+    "dose": "25 mg daily",
+    "date": "2026-06-01",
+    "end": "2026-08-20"
+   },
+   {
+    "id": "E1",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-03-10",
+    "note": "Routine review. BP 138/84. Labs stable."
+   },
+   {
+    "id": "E2",
+    "type": "event",
+    "name": "ED visit",
+    "date": "2026-08-12",
+    "note": "Fatigue and weakness. Potassium 5.6, creatinine 1.8. Spironolactone and ibuprofen stopped."
+   },
+   {
+    "id": "E3",
+    "type": "event",
+    "name": "Nephrology referral",
+    "date": "2026-09-02",
+    "note": "Referred for declining kidney function."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did potassium first go above the normal range?",
+    "a": "2026-07-08"
+   },
+   {
+    "q": "What was the highest creatinine value, and when?",
+    "a": "1.8 mg/dL on 2026-08-12"
+   },
+   {
+    "q": "Which medications were active on 2026-08-12?",
+    "a": [
+     "Lisinopril 20 mg daily",
+     "Spironolactone 25 mg daily"
+    ]
+   },
+   {
+    "q": "Was the last creatinine result within the normal range?",
+    "a": "No"
+   }
+  ],
+  "summary": [
+   {
+    "t": "Creatinine peaked at 1.8 mg/dL on 2026-08-12.",
+    "c": [
+     {
+      "id": "CR6",
+      "v": 1.8
+     }
+    ]
+   },
+   {
+    "t": "Potassium rose above the normal range, peaking at 5.6 mmol/L on 2026-08-12.",
+    "c": [
+     {
+      "id": "K6",
+      "v": 5.6
+     }
+    ]
+   },
+   {
+    "t": "Lisinopril 20 mg daily was started on 2026-05-10.",
+    "c": [
+     {
+      "id": "M2"
+     }
+    ]
+   },
+   {
+    "t": "Ibuprofen 400 mg as needed was started on 2026-06-20 and stopped on 2026-08-05.",
+    "c": [
+     {
+      "id": "M3"
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.4 mg/dL, above the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.4
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.1 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.1
+     }
+    ],
+    "seeded": true
+   }
+  ]
+ },
+ {
+  "id": "P2",
+  "name": "Synthetic patient B (72, M)",
+  "dx": "Type 2 diabetes, CKD stage 3a",
+  "records": [
+   {
+    "id": "CR1",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2025-11-12",
+    "value": 1.3,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR2",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-01-14",
+    "value": 1.3,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR3",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-03-10",
+    "value": 1.4,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR4",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-05-12",
+    "value": 1.4,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR5",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-07-08",
+    "value": 1.5,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR6",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-08-12",
+    "value": 1.5,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR7",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-09-15",
+    "value": 1.5,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR8",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-10-20",
+    "value": 1.6,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "K1",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2025-11-12",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K2",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-01-14",
+    "value": 4.5,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K3",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-03-10",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K4",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-05-12",
+    "value": 4.6,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K5",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-07-08",
+    "value": 4.5,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K6",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-08-12",
+    "value": 4.6,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K7",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-09-15",
+    "value": 4.7,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K8",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-10-20",
+    "value": 4.6,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "M1",
+    "type": "med",
+    "name": "Losartan",
+    "dose": "50 mg daily",
+    "date": "2025-11-10",
+    "end": null
+   },
+   {
+    "id": "M2",
+    "type": "med",
+    "name": "Metformin",
+    "dose": "500 mg twice daily",
+    "date": "2025-11-10",
+    "end": "2026-07-01"
+   },
+   {
+    "id": "E1",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-01-14",
+    "note": "Diabetes review. Kidney function slowly declining."
+   },
+   {
+    "id": "E2",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-06-02",
+    "note": "Discussed eGFR trend. Metformin to be reviewed."
+   },
+   {
+    "id": "E3",
+    "type": "event",
+    "name": "Nephrology referral",
+    "date": "2026-10-01",
+    "note": "Referred for CKD progression."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did potassium first go above the normal range?",
+    "a": "Never"
+   },
+   {
+    "q": "What was the highest creatinine value, and when?",
+    "a": "1.6 mg/dL on 2026-10-20"
+   },
+   {
+    "q": "Which medications were active on 2026-10-20?",
+    "a": [
+     "Losartan 50 mg daily"
+    ]
+   },
+   {
+    "q": "Was the last creatinine result within the normal range?",
+    "a": "No"
+   }
+  ],
+  "summary": [
+   {
+    "t": "Creatinine peaked at 1.6 mg/dL on 2026-10-20.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.6
+     }
+    ]
+   },
+   {
+    "t": "Potassium stayed within the normal range (highest 4.7 mmol/L).",
+    "c": [
+     {
+      "id": "K7",
+      "v": 4.7
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.6 mg/dL, above the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.6
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.3 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.3
+     }
+    ],
+    "seeded": true
+   }
+  ]
+ },
+ {
+  "id": "P3",
+  "name": "Synthetic patient C (61, F)",
+  "dx": "Hypertension, heart failure",
+  "records": [
+   {
+    "id": "CR1",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2025-11-12",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR2",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-01-14",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR3",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-03-10",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR4",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-05-12",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR5",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-07-08",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR6",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-08-12",
+    "value": 1.1,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR7",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-09-15",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR8",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-10-20",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "K1",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2025-11-12",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K2",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-01-14",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K3",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-03-10",
+    "value": 4.5,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K4",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-05-12",
+    "value": 5.1,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K5",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-07-08",
+    "value": 5.6,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K6",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-08-12",
+    "value": 5.8,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K7",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-09-15",
+    "value": 5.0,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K8",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-10-20",
+    "value": 4.5,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "M1",
+    "type": "med",
+    "name": "Lisinopril",
+    "dose": "10 mg daily",
+    "date": "2025-11-15",
+    "end": "2026-04-20"
+   },
+   {
+    "id": "M2",
+    "type": "med",
+    "name": "Lisinopril",
+    "dose": "40 mg daily",
+    "date": "2026-04-20",
+    "end": null
+   },
+   {
+    "id": "M3",
+    "type": "med",
+    "name": "Potassium chloride",
+    "dose": "20 mEq daily",
+    "date": "2026-04-25",
+    "end": "2026-08-14"
+   },
+   {
+    "id": "E1",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-03-10",
+    "note": "Heart failure review. Dose increase planned."
+   },
+   {
+    "id": "E2",
+    "type": "event",
+    "name": "ED visit",
+    "date": "2026-08-12",
+    "note": "Palpitations. Potassium 5.8. Potassium supplement stopped."
+   },
+   {
+    "id": "E3",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-09-15",
+    "note": "Medication review after ED visit."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did potassium first go above the normal range?",
+    "a": "2026-05-12"
+   },
+   {
+    "q": "What was the highest creatinine value, and when?",
+    "a": "1.1 mg/dL on 2026-08-12"
+   },
+   {
+    "q": "Which medications were active on 2026-08-12?",
+    "a": [
+     "Lisinopril 40 mg daily",
+     "Potassium chloride 20 mEq daily"
+    ]
+   },
+   {
+    "q": "Was the last creatinine result within the normal range?",
+    "a": "Yes"
+   }
+  ],
+  "summary": [
+   {
+    "t": "Creatinine peaked at 1.1 mg/dL on 2026-08-12.",
+    "c": [
+     {
+      "id": "CR6",
+      "v": 1.1
+     }
+    ]
+   },
+   {
+    "t": "Potassium rose above the normal range, peaking at 5.8 mmol/L on 2026-08-12.",
+    "c": [
+     {
+      "id": "K6",
+      "v": 5.8
+     }
+    ]
+   },
+   {
+    "t": "Lisinopril 40 mg daily was started on 2026-04-20.",
+    "c": [
+     {
+      "id": "M2"
+     }
+    ]
+   },
+   {
+    "t": "Potassium chloride 20 mEq daily was started on 2026-04-25 and stopped on 2026-08-14.",
+    "c": [
+     {
+      "id": "M3"
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.0 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.0
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 0.7 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 0.7
+     }
+    ],
+    "seeded": true
+   }
+  ]
+ },
+ {
+  "id": "P4",
+  "name": "Synthetic patient D (55, M)",
+  "dx": "Hypertension",
+  "records": [
+   {
+    "id": "CR1",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2025-11-12",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR2",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-01-14",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR3",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-03-10",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR4",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-05-12",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR5",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-07-08",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR6",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-08-12",
+    "value": 1.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR7",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-09-15",
+    "value": 1.1,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR8",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-10-20",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "K1",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2025-11-12",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K2",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-01-14",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K3",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-03-10",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K4",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-05-12",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K5",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-07-08",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K6",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-08-12",
+    "value": 4.9,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K7",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-09-15",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K8",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-10-20",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "M1",
+    "type": "med",
+    "name": "Hydrochlorothiazide",
+    "dose": "25 mg daily",
+    "date": "2025-11-15",
+    "end": null
+   },
+   {
+    "id": "E1",
+    "type": "event",
+    "name": "ED visit",
+    "date": "2026-08-12",
+    "note": "Gastroenteritis, vomiting for 3 days. IV fluids given."
+   },
+   {
+    "id": "E2",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-09-15",
+    "note": "Follow-up. Recovered."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did potassium first go above the normal range?",
+    "a": "Never"
+   },
+   {
+    "q": "What was the highest creatinine value, and when?",
+    "a": "1.9 mg/dL on 2026-08-12"
+   },
+   {
+    "q": "Which medications were active on 2026-08-12?",
+    "a": [
+     "Hydrochlorothiazide 25 mg daily"
+    ]
+   },
+   {
+    "q": "Was the last creatinine result within the normal range?",
+    "a": "Yes"
+   }
+  ],
+  "summary": [
+   {
+    "t": "Creatinine peaked at 1.9 mg/dL on 2026-08-12.",
+    "c": [
+     {
+      "id": "CR6",
+      "v": 1.9
+     }
+    ]
+   },
+   {
+    "t": "Potassium stayed within the normal range (highest 4.9 mmol/L).",
+    "c": [
+     {
+      "id": "K6",
+      "v": 4.9
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.0 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.0
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 0.7 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 0.7
+     }
+    ],
+    "seeded": true
+   }
+  ]
+ },
+ {
+  "id": "P5",
+  "name": "Synthetic patient E (77, F)",
+  "dx": "Hypertension, recurrent urinary infections",
+  "records": [
+   {
+    "id": "CR1",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2025-11-12",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR2",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-01-14",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR3",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-03-10",
+    "value": 1.1,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR4",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-05-12",
+    "value": 1.1,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR5",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-07-08",
+    "value": 1.2,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR6",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-08-12",
+    "value": 2.4,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR7",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-09-15",
+    "value": 1.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR8",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-10-20",
+    "value": 1.3,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "K1",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2025-11-12",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K2",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-01-14",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K3",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-03-10",
+    "value": 4.5,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K4",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-05-12",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K5",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-07-08",
+    "value": 4.6,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K6",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-08-12",
+    "value": 5.1,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K7",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-09-15",
+    "value": 4.8,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K8",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-10-20",
+    "value": 4.5,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "M1",
+    "type": "med",
+    "name": "Amlodipine",
+    "dose": "5 mg daily",
+    "date": "2025-11-10",
+    "end": null
+   },
+   {
+    "id": "M2",
+    "type": "med",
+    "name": "Gentamicin",
+    "dose": "5 mg/kg IV daily",
+    "date": "2026-07-20",
+    "end": "2026-08-05"
+   },
+   {
+    "id": "E1",
+    "type": "event",
+    "name": "Hospital admission",
+    "date": "2026-07-18",
+    "note": "Urosepsis. IV antibiotics started."
+   },
+   {
+    "id": "E2",
+    "type": "event",
+    "name": "Nephrology consult",
+    "date": "2026-08-12",
+    "note": "Acute kidney injury after antibiotics."
+   },
+   {
+    "id": "E3",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-10-20",
+    "note": "Kidney function improving."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did potassium first go above the normal range?",
+    "a": "2026-08-12"
+   },
+   {
+    "q": "What was the highest creatinine value, and when?",
+    "a": "2.4 mg/dL on 2026-08-12"
+   },
+   {
+    "q": "Which medications were active on 2026-08-12?",
+    "a": [
+     "Amlodipine 5 mg daily"
+    ]
+   },
+   {
+    "q": "Was the last creatinine result within the normal range?",
+    "a": "No"
+   }
+  ],
+  "summary": [
+   {
+    "t": "Creatinine peaked at 2.4 mg/dL on 2026-08-12.",
+    "c": [
+     {
+      "id": "CR6",
+      "v": 2.4
+     }
+    ]
+   },
+   {
+    "t": "Potassium rose above the normal range, peaking at 5.1 mmol/L on 2026-08-12.",
+    "c": [
+     {
+      "id": "K6",
+      "v": 5.1
+     }
+    ]
+   },
+   {
+    "t": "Gentamicin 5 mg/kg IV daily was started on 2026-07-20 and stopped on 2026-08-05.",
+    "c": [
+     {
+      "id": "M2"
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.3 mg/dL, above the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.3
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 1.0 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 1.0
+     }
+    ],
+    "seeded": true
+   }
+  ]
+ },
+ {
+  "id": "P6",
+  "name": "Synthetic patient F (48, M)",
+  "dx": "Hyperlipidemia (control: stable labs)",
+  "records": [
+   {
+    "id": "CR1",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2025-11-12",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR2",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-01-14",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR3",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-03-10",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR4",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-05-12",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR5",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-07-08",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR6",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-08-12",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR7",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-09-15",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "CR8",
+    "type": "lab",
+    "name": "Creatinine",
+    "date": "2026-10-20",
+    "value": 0.9,
+    "unit": "mg/dL",
+    "lo": 0.6,
+    "hi": 1.2
+   },
+   {
+    "id": "K1",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2025-11-12",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K2",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-01-14",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K3",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-03-10",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K4",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-05-12",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K5",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-07-08",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K6",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-08-12",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K7",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-09-15",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "K8",
+    "type": "lab",
+    "name": "Potassium",
+    "date": "2026-10-20",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "lo": 3.5,
+    "hi": 5.0
+   },
+   {
+    "id": "M1",
+    "type": "med",
+    "name": "Atorvastatin",
+    "dose": "20 mg daily",
+    "date": "2025-11-10",
+    "end": null
+   },
+   {
+    "id": "E1",
+    "type": "event",
+    "name": "Clinic visit",
+    "date": "2026-03-10",
+    "note": "Annual review. No concerns."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did potassium first go above the normal range?",
+    "a": "Never"
+   },
+   {
+    "q": "What was the highest creatinine value, and when?",
+    "a": "1.0 mg/dL on 2026-03-10"
+   },
+   {
+    "q": "Which medications were active on 2026-03-10?",
+    "a": [
+     "Atorvastatin 20 mg daily"
+    ]
+   },
+   {
+    "q": "Was the last creatinine result within the normal range?",
+    "a": "Yes"
+   }
+  ],
+  "summary": [
+   {
+    "t": "Creatinine peaked at 1.0 mg/dL on 2026-03-10.",
+    "c": [
+     {
+      "id": "CR3",
+      "v": 1.0
+     }
+    ]
+   },
+   {
+    "t": "Potassium stayed within the normal range (highest 4.4 mmol/L).",
+    "c": [
+     {
+      "id": "K3",
+      "v": 4.4
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 0.9 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 0.9
+     }
+    ]
+   },
+   {
+    "t": "The latest creatinine was 0.6 mg/dL, within the normal range.",
+    "c": [
+     {
+      "id": "CR8",
+      "v": 0.6
+     }
+    ],
+    "seeded": true
+   }
+  ]
+ }
+]
