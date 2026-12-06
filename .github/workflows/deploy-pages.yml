@@ -30,6 +30,7 @@ jobs:
           mkdir -p _site/data
           cp index.html app.js style.css bn.js _site/
           cp data/dataset_v2.js data/bn_model.js _site/data/
+          cp patient-timeline-explorer-qr.png _site/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
         with:

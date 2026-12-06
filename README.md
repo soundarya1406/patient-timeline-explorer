@@ -4,6 +4,10 @@ An HCI + AI + healthcare course prototype. It lets a clinician review a patient 
 
 **Public demo:** <https://soundarya1406.github.io/patient-timeline-explorer/>. The static demo supports the timeline, rule-based summaries and handover. LLM generation requires the local server and a private API key, so it is unavailable on the public demo.
 
+**Share the demo:**
+
+<img src="patient-timeline-explorer-qr.png" alt="QR code for the public demo" width="240">
+
 ## Quick start
 1. In a terminal inside this folder: `python3 server.py` (Windows: `py server.py`). Needs Python 3.8+ only, no installs. Your browser opens at http://127.0.0.1:8000.
    Opening `index.html` directly also works for everything except the LLM button.
