@@ -1,7 +1,7 @@
 if(typeof PATIENTS_HAND!=="undefined")PATIENTS.push(...PATIENTS_HAND);
 const TODAY="2026-11-05",X0="2025-11-01";
 let PI=0,P=PATIENTS[0],R=P.records,study=null,hl=new Set(),hlS="",scrollReset=false;
-const on=id=>sel===id||hl.has(id);
+const on=id=>sel===id||hl.has(id)||(view==="H"&&(hs().highlights||[]).includes(id));
 const by=id=>R.find(r=>r.id===id);
 const DET0='<h2>Record details</h2><p class="pt">Select a point, bar or marker, or a citation, to see the record.</p>';
 function loadPatient(i){hl=new Set();hlS="";scrollReset=true;PI=i;P=PATIENTS[i];R=P.records;sel=null;range=null;tab="lab";det.innerHTML=DET0}
@@ -59,7 +59,7 @@ function render(){const sc0=document.querySelector("#left .scroll"),sl0=scrollRe
   left.querySelectorAll("tr[data-id]").forEach(t=>t.onclick=()=>pick(t.dataset.id))}
  else if(view==="C")course();else if(view==="B")bnv();else ho();
  summary();banner();ann()}
-let useLlm=false;const LLM={};
+let useLlm=false;const LLM={},staticDemo=location.hostname.endsWith(".github.io");
 const iso=m=>new Date(m).toISOString().slice(0,10),rk=r=>r?iso(r[0])+"_"+iso(r[1]):"",fmt=d=>new Date(d+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
 function anchor(s){const ds=[];s.c.forEach(c=>{const r=by(c.id);if(r){ds.push(r.date);if(r.end)ds.push(r.end)}});ds.sort();return ds.length?[ds[0],ds[ds.length-1]]:null}
 function curList(per=true){const whole=useLlm&&LLM[P.id+"|"],pe=per&&range&&useLlm&&LLM[P.id+"|"+rk(range)],src=pe?pe.statements:whole?whole.statements:P.summary.filter(s=>seed||!s.seeded);
@@ -67,20 +67,20 @@ function curList(per=true){const whole=useLlm&&LLM[P.id+"|"],pe=per&&range&&useL
  return L.sort((p,q)=>p.a&&q.a?(p.a[0]<q.a[0]?-1:p.a[0]>q.a[0]?1:0):p.a?-1:q.a?1:0)}
 const curSum=()=>curList().map(x=>x.s);
 function focusOn(a){const sc=document.querySelector("#left .scroll"),svg=document.getElementById("svg");if(sc&&svg&&a){const mid=(ms(a[0])+ms(a[1]))/2,px=PL+(mid-A)/(Z-A)*(W-PL-PR),k=svg.getBoundingClientRect().width/W;sc.scrollLeft=px*k-sc.clientWidth/2}}
-async function genLLM(force,rng){const set=t=>{const e=document.getElementById("llmMsg");if(e)e.textContent=t},id=P.id;if(location.protocol==="file:"){set("The LLM needs the local server. Run: python3 server.py, then open the address it prints (do not open index.html directly).");return}set("Asking the model. This can take 10 to 60 seconds...");
+async function genLLM(force,rng){const set=t=>{const e=document.getElementById("llmMsg");if(e)e.textContent=t},id=P.id;if(staticDemo){set("LLM generation is not hosted in this public static demo. Rule-based summaries, the timeline and handover work here.");return}if(location.protocol==="file:"){set("The LLM needs the local server. Run: python3 server.py, then open the address it prints (do not open index.html directly).");return}set("Asking the model. This can take 10 to 60 seconds...");
  try{const r=await fetch("/api/summarize",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({patient_id:id,force},rng?{start:iso(rng[0]),end:iso(rng[1])}:{}))}),d=await r.json();
   if(!r.ok)throw new Error(d.error||"HTTP "+r.status);LLM[d.patient_id+"|"+(d.range||"")]=d;useLlm=true;L("llm-generate",d.model+(rng?" period "+rk(rng):"")+(d.cached?" (saved)":""));if(P.id===d.patient_id)summary()}
  catch(e){set(e.message&&e.message!=="Failed to fetch"?e.message:"Cannot reach the local server. Run: python3 server.py, then open the address it prints (do not open index.html directly).")}}
 function summary(){const p=document.getElementById("sumP");
  if(view==="L"){p.innerHTML=`<h2>Summary</h2><p class="pt">No AI summary in list view. This is the baseline condition.</p>`;return}
- if(view==="H"){p.innerHTML=`<h2>About this handover</h2><p class="pt">Statements come from the chart summary and carry record citations. Click a citation to see the record. Anything the checker cannot verify is flagged.</p>`;return}
+ if(view==="H"){p.innerHTML=`<h2>About this handover</h2><p class="pt">Statements come from the chart summary and carry record citations. Click a citation to see the record. Use Timeline highlights to mark chart records for the handover; marked records are included in copied or downloaded text.</p>`;return}
  if(view==="C"){p.innerHTML=`<h2>About this chronology</h2><p class="pt">Built directly from the records, with no AI: conditions, periods when a result was outside its range, visits, notes and medications, plus your annotations. Click an entry to see the record.</p>`;return}
  if(view==="B"){p.innerHTML=`<h2>About this model</h2><p class="pt">A small Bayesian network with hand-set probabilities. Evidence comes from the chart as of the chosen date. It shows how evidence combines, and it is a teaching aid only: it is not validated and must not guide care. Edit data/bn_model.js to change the numbers.</p>`;return}
  const mine=useLlm&&((range&&LLM[P.id+"|"+rk(range)])||LLM[P.id+"|"]),res=curList().map(x=>Object.assign(x,{v:verify(x.s)})),cov=coverage(res.filter(x=>!x.v.E.length).map(x=>x.s)).filter(i=>!range||inR(by(i.id))),miss=cov.filter(i=>!i.hit),tally={};
  res.forEach(x=>x.v.E.forEach(e=>tally[e[0]]=(tally[e[0]]||0)+1));
  const chip=id=>`<button class="chip" data-cite="${id}">${id}</button>`,flag=res.filter(x=>x.v.E.length).length,lab=a=>a?(a[0]===a[1]?fmt(a[0]):fmt(a[0])+" to "+fmt(a[1])):"Undated";
- p.innerHTML=`<h2>Chart summary, in date order</h2><div class="seg" role="group" aria-label="Summary source"><button id="srcR" aria-pressed="${!mine}">Rule-based</button><button id="srcL" aria-pressed="${!!mine}">LLM</button></div> <button class="b" id="genL">${LLM[P.id+"|"]?"Regenerate":"Generate with LLM"}</button>${range?` <button class="b" id="genP">Summarize selected period</button>`:""}
- <div class="pt" style="margin:6px 0 8px" id="llmMsg">${mine?(mine.mock?"DEMO ONLY: fake output from mock mode, not a real model. ":"")+`Written by ${esc(mine.model)} (${esc(mine.provider)})${mine.cached?", saved result":""}${mine.range?", limited to the selected period":""}. Chart sent: ${mine.prompt_chars} characters.`:"Rule-based summary (no AI): fixed rules pick the most important facts from the records and doctor notes, and each statement says why it was chosen. To compare with a real model, start python3 server.py with a key in .env and press Generate."} Every statement is checked against the record.</div>
+ p.innerHTML=`<h2>Chart summary, in date order</h2><div class="seg" role="group" aria-label="Summary source"><button id="srcR" aria-pressed="${!mine}">Rule-based</button><button id="srcL" aria-pressed="${!!mine}" ${staticDemo?"disabled":""}>LLM</button></div> <button class="b" id="genL" ${staticDemo?"disabled":""}>${LLM[P.id+"|"]?"Regenerate":"Generate with LLM"}</button>${range?` <button class="b" id="genP" ${staticDemo?"disabled":""}>Summarize selected period</button>`:""}
+ <div class="pt" style="margin:6px 0 8px" id="llmMsg">${mine?(mine.mock?"DEMO ONLY: fake output from mock mode, not a real model. ":"")+`Written by ${esc(mine.model)} (${esc(mine.provider)})${mine.cached?", saved result":""}${mine.range?", limited to the selected period":""}. Chart sent: ${mine.prompt_chars} characters.`:staticDemo?"Public static demo: rule-based summaries are available; LLM generation requires a server-side API key.":"Rule-based summary (no AI): fixed rules pick the most important facts from the records and doctor notes, and each statement says why it was chosen. To compare with a real model, start python3 server.py with a key in .env and press Generate."} Every statement is checked against the record.</div>
  ${range?`<div class="note"><b>Selected period:</b> ${fmt(iso(range[0]))} to ${fmt(iso(range[1]))}. ${res.length} statement(s) fall in it. <a href="#" id="clrP">Show whole chart</a></div>`:`<div class="note">Click a date or statement to find it on the timeline. Drag across the timeline to see only one period.</div>`}
  <div class="sum"><ul>`+(res.length?res.map((x,i)=>`<li class="tl${(x.a&&x.s.c.some(c=>c.id===sel))||hlS===x.s.t?" cur":""}" data-i="${i}"><button class="dt" data-i="${i}">${lab(x.a)}</button> ${esc(x.s.t)} ${x.s.c.map(c=>chip(c.id)).join("")}${x.s.why?`<span class="note" style="display:block">Why chosen: ${esc(x.s.why)}</span>`:""}${x.v.E.length?`<span class="bad"><b>Not verified.</b> ${x.v.E.map(e=>cap(e[0])+": "+esc(e[1])+".").join(" ")}</span>`:`<span class="good">Matches the record.</span>`}${x.v.W.length?`<span class="amb">Use your judgment: ${x.v.W.map(e=>e[1]).join(" ")}</span>`:""}</li>`).join(""):`<li class="note">No summary statements fall in this period.${range&&useLlm?" Press Summarize selected period to ask the model about just this time.":""}</li>`)+
  `</ul></div><p class="note"><b>Checker:</b> ${flag} of ${res.length} statements flagged${flag?" ("+Object.entries(tally).map(([k,v])=>k+" "+v).join(", ")+")":""}.</p>
@@ -104,14 +104,15 @@ function pick(id,fromCite){sel=id;L("select",id);if(id.startsWith("ann:")){const
  else document.querySelectorAll("tr[data-id]").forEach(t=>t.classList.toggle("sel",t.dataset.id===id));
  if(fromCite&&view==="L")L("cite-in-list");showDet()}
 function wire(){const svg=document.getElementById("svg");
- svg.querySelectorAll("[data-id]").forEach(e=>{e.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();pick(e.dataset.id)}}});
+ const activate=id=>view==="H"&&hs().markMode?toggleHandoverHighlight(id):pick(id);
+ svg.querySelectorAll("[data-id]").forEach(e=>{e.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();activate(e.dataset.id)}}});
  const t=ev=>{const b=svg.getBoundingClientRect(),px=(ev.clientX-b.left)/b.width*W;return A+(px-PL)/(W-PL-PR)*(Z-A)};
  // A click picks the marker NEAREST the pointer (not whichever is drawn on top), so overlapping dots and stacked triangles can all be chosen.
  const nearest=ev=>{let best=null;svg.querySelectorAll("[data-id]").forEach(e=>{const r=e.getBoundingClientRect(),dx=Math.max(r.left-ev.clientX,0,ev.clientX-r.right),dy=Math.max(r.top-ev.clientY,0,ev.clientY-r.bottom),d=Math.hypot(dx,dy),c=Math.hypot(ev.clientX-(r.left+r.width/2),ev.clientY-(r.top+r.height/2));
   if(d<=6&&(!best||d<best.d-.01||(Math.abs(d-best.d)<=.01&&c<best.c)))best={e,d,c}});return best&&best.e};
  let a=null,sx=0,sy=0;svg.onpointerdown=ev=>{a=t(ev);sx=ev.clientX;sy=ev.clientY;try{svg.setPointerCapture(ev.pointerId)}catch(_){}};
  svg.onpointerup=ev=>{if(a===null)return;const moved=Math.hypot(ev.clientX-sx,ev.clientY-sy)>5,b=t(ev),a0=a;a=null;
-  if(!moved){const m=nearest(ev);if(m){pick(m.dataset.id)}else if(range){range=null;render()}return}
+  if(!moved){const m=nearest(ev);if(m){activate(m.dataset.id)}else if(range){range=null;render()}return}
   if(Math.abs(b-a0)>864e5*5){range=[Math.max(A,Math.min(a0,b)),Math.min(Z,Math.max(a0,b))];L("brush",iso(range[0])+"/"+iso(range[1]));render()}};
  const c=document.getElementById("clr");if(c)c.onclick=e=>{e.preventDefault();range=null;render()}}
 vT.onclick=()=>{view="T";L("view","timeline");render()};vL.onclick=()=>{view="L";L("view","list");render()};vC.onclick=()=>{view="C";L("view","course");render()};vB.onclick=()=>{view="B";L("view","belief");render()};vH.onclick=()=>{view="H";L("view","handover");render()};
@@ -166,7 +167,7 @@ function coverage(ok){const cited=new Set(ok.flatMap(s=>s.c.map(c=>c.id))),items
 
 // ---- Handover (I-PASS: Starmer et al., NEJM 2014) ----
 const HO={},esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
-const hs=()=>HO[P.id]||(HO[P.id]={sev:null,acts:null,cont:"",syn:"",chk:[false,false,false,false]});
+const hs=()=>HO[P.id]||(HO[P.id]={sev:null,acts:null,cont:"",syn:"",chk:[false,false,false,false],highlights:[],markMode:false});
 const SEV=["Stable","Watcher","Unstable"],CHK=["Illness severity","Key abnormal results","Action list","If-then contingencies"];
 const NONLAB=["Systolic blood pressure","Diastolic blood pressure","Heart rate","Body weight","Body mass index"];
 function hdata(){const names=[...new Set(R.filter(r=>r.type==="lab"&&!NONLAB.includes(r.name)).map(r=>r.name))],
@@ -174,15 +175,23 @@ function hdata(){const names=[...new Set(R.filter(r=>r.type==="lab"&&!NONLAB.inc
  stm=curList(false).map(x=>x.s).filter(s=>!s.seeded).map(s=>({s,bad:verify(s).E.map(e=>cap(e[0])+": "+e[1])})),
  act=R.filter(r=>r.type==="med"&&!r.end).length,vis=R.filter(r=>r.type==="event"&&!isCond(r)).sort((a,b)=>a.date<b.date?-1:1).pop();
  return{abn,stm,act,vis}}
-function htext(){const h=hs(),d=hdata();
+function handoverHighlightText(id){const r=by(id);if(r){if(r.type==="lab")return`${r.name}: ${r.value} ${r.unit} on ${r.date} [${r.id}]`;if(r.type==="med")return`${r.name} (${r.dose}) from ${r.date} to ${r.end||"ongoing"} [${r.id}]`;if(r.type==="event")return`${r.name} on ${r.date}${r.note?": "+r.note:""} [${r.id}]`;return`${r.name} on ${r.date}: ${r.text||""} [${r.id}]`}
+ const an=id.startsWith("ann:")&&anns().find(x=>"ann:"+x.id===id);return an?`${an.kind} annotation on ${annDates(an)[0]}: ${an.text} [${id}]`:""}
+function toggleHandoverHighlight(id){const h=hs(),a=h.highlights||(h.highlights=[]),i=a.indexOf(id);if(i<0)a.push(id);else a.splice(i,1);L("handover-highlight",id);render()}
+function htext(){const h=hs(),d=hdata(),marks=(h.highlights||[]).map(handoverHighlightText).filter(Boolean);
  return[`HANDOVER (I-PASS) - ${P.name}`,"Draft from chart data. Reviewed by outgoing clinician: ____","",
  `I - ILLNESS SEVERITY: ${h.sev}`,"","P - PATIENT SUMMARY",...d.stm.map(x=>`- ${x.s.t} [${x.s.c.map(c=>c.id).join(", ")}]${x.bad.length?" (NOT VERIFIED: "+x.bad.join("; ")+")":""}`),
- `- Active medications: ${d.act}.${d.vis?" Most recent visit: "+d.vis.name+" on "+d.vis.date+".":""}`,"","A - ACTION LIST",...h.acts.map(a=>`[${a.done?"x":" "}] ${a.t}`),"",
+ `- Active medications: ${d.act}.${d.vis?" Most recent visit: "+d.vis.name+" on "+d.vis.date+".":""}`,
+ ...(marks.length?["","HIGHLIGHTED TIMELINE RECORDS",...marks.map(x=>"- "+x)]:[]),
+ "","A - ACTION LIST",...h.acts.map(a=>`[${a.done?"x":" "}] ${a.t}`),"",
  "S - SITUATION AWARENESS AND CONTINGENCY",h.cont||"(none entered)","","S - SYNTHESIS BY RECEIVER",...CHK.map((c,i)=>`[${h.chk[i]?"x":" "}] Read back: ${c}`),h.syn||"(receiver summary not entered)"].join("\n")}
-function ho(){const h=hs(),d=hdata(),left=document.getElementById("left");
+function ho(){const h=hs(),d=hdata(),left=document.getElementById("left"),marks=(h.highlights||[]).map(id=>({id,t:handoverHighlightText(id)})).filter(x=>x.t);
  if(!h.sev)h.sev=d.abn.length?"Watcher":"Stable";
  if(!h.acts)h.acts=d.abn.map(r=>({t:`Recheck ${r.name} (latest ${r.value} ${r.unit} on ${r.date}, range ${r.lo}-${r.hi})`,done:false}));
  left.innerHTML=`<h2>Handover (I-PASS)</h2><p class="note">Draft prepared from the chart. The outgoing clinician must review and edit every part. Suggestions are not clinical advice.</p>
+ <details class="hchart" open><summary><b>Timeline highlights</b> <span class="note">${marks.length} selected</span></summary><p class="note">${h.markMode?"Marking is on: click a timeline record to add or remove it from the handover.":"Turn on marking, then click the timeline records to call out for this handover."} Highlighted records are included in the copied or downloaded handover.</p>
+ <p><button class="b" id="hmarkMode" aria-pressed="${!!h.markMode}">${h.markMode?"Stop marking":"Mark timeline records"}</button> <button class="b" id="hClear" ${marks.length?"":"disabled"}>Clear highlights</button></p>
+ <div class="scroll">${tl()}</div>${marks.length?`<ul class="hmarks">${marks.map(x=>`<li>${esc(x.t)} <button class="b" data-hremove="${esc(x.id)}" aria-label="Remove highlight">Remove</button></li>`).join("")}</ul>`:""}</details>
  <h3>I: Illness severity</h3><select id="hsev" aria-label="Illness severity">${SEV.map(s=>`<option ${s===h.sev?"selected":""}>${s}</option>`).join("")}</select>
  <span class="note">Suggested from the chart: ${d.abn.length?"Watcher, because the latest "+d.abn.map(r=>r.name).join(", ")+" "+(d.abn.length>1?"are":"is")+" outside range":"Stable, no latest lab outside range"}. You decide.</span>
  <h3>P: Patient summary</h3><ul style="padding-left:18px;margin:0">${d.stm.map(x=>`<li>${x.s.t} ${x.s.c.map(c=>`<button class="chip" data-cite="${c.id}">${c.id}</button>`).join("")}${x.bad.length?`<span class="bad">Not verified: ${x.bad.join("; ")}.</span>`:""}</li>`).join("")}<li>Active medications: ${d.act}.${d.vis?` Most recent visit: ${d.vis.name} on ${d.vis.date}.`:""}</li></ul>
@@ -190,6 +199,10 @@ function ho(){const h=hs(),d=hdata(),left=document.getElementById("left");
  <h3>S: Situation awareness and contingency</h3><p class="note">Watch: ${d.abn.length?d.abn.map(r=>`${r.name} ${r.value} ${r.unit}`).join(", "):"no lab outside range at the latest result"}. Write "If ..., then ..." for the next shift.</p><textarea id="hcont" rows="3" aria-label="Situation awareness and contingency" placeholder="If ___, then ___.">${esc(h.cont)}</textarea>
  <h3>S: Synthesis by receiver</h3><p class="note">The incoming clinician reads back, then confirms:</p>${CHK.map((c,i)=>`<label class="act"><input type="checkbox" data-c="${i}" ${h.chk[i]?"checked":""}> ${c}</label>`).join("")}<textarea id="hsyn" rows="3" aria-label="Receiver summary" placeholder="Receiver's summary in their own words">${esc(h.syn)}</textarea>
  <p><button class="b" id="hcopy">Copy as text</button> <button class="b" id="hdl">Download .txt</button> <span class="note" id="hmsg"></span></p>`;
+ wire();
+ hmarkMode.onclick=()=>{h.markMode=!h.markMode;L("handover-mark-mode",h.markMode);render()};
+ hClear.onclick=()=>{h.highlights=[];L("handover-clear-highlights");render()};
+ left.querySelectorAll("[data-hremove]").forEach(e=>e.onclick=()=>{h.highlights=h.highlights.filter(id=>id!==e.dataset.hremove);L("handover-unhighlight",e.dataset.hremove);render()});
  hsev.onchange=()=>{h.sev=hsev.value;L("handover-severity",h.sev)};
  hcont.onchange=()=>{h.cont=hcont.value;L("handover-contingency")};hsyn.onchange=()=>{h.syn=hsyn.value;L("handover-synthesis")};
  left.querySelectorAll("[data-d]").forEach(e=>e.onchange=()=>{h.acts[+e.dataset.d].done=e.checked});

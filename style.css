@@ -45,4 +45,5 @@ details{margin:4px 0}
 .mon{display:grid;grid-template-columns:minmax(140px,1.2fr) 2fr 44px 92px;gap:2px 10px;align-items:center;margin:8px 0}.mon .note{grid-column:1/-1}.mon select{font:inherit;font-size:13px;padding:2px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px}
 .bar{position:relative;height:12px;background:var(--line);border-radius:6px}.bar i{display:block;height:100%;background:var(--ink);border-radius:6px}.bar b{position:absolute;top:-3px;width:2px;height:18px;background:var(--fg)}.pc{font-weight:600;text-align:right}
 .qry{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:8px 0}.chr{margin:4px 0;font-size:14px}.chr .bd{display:inline-block;min-width:64px;font-size:11px;text-transform:uppercase;color:var(--mut)}
+.hchart{margin:8px 0 16px}.hchart>summary{cursor:pointer}.hmarks{list-style:none;padding:0;margin:8px 0}.hmarks li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid var(--line);font-size:13px}
 @media(max-width:600px){.mon{grid-template-columns:1fr 1fr}.mon .bar{grid-column:1/-1}}

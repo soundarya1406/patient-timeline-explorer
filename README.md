@@ -2,6 +2,8 @@
 
 An HCI + AI + healthcare course prototype. It lets a clinician review a patient chart as a timeline, with summaries in which every statement is checked against the record. Motivated by Yang et al., CHI 2016 (https://doi.org/10.1145/2858036.2858373). **All data is synthetic. Nothing here is clinically validated or for patient care.**
 
+**Public demo:** <https://soundarya1406.github.io/patient-timeline-explorer/>. The static demo supports the timeline, rule-based summaries and handover. LLM generation requires the local server and a private API key, so it is unavailable on the public demo.
+
 ## Quick start
 1. In a terminal inside this folder: `python3 server.py` (Windows: `py server.py`). Needs Python 3.8+ only, no installs. Your browser opens at http://127.0.0.1:8000.
    Opening `index.html` directly also works for everything except the LLM button.
@@ -18,7 +20,7 @@ An HCI + AI + healthcare course prototype. It lets a clinician review a patient 
 - **Summary** (right, in date order): each statement shows its date, citation chips and a checker verdict. Click a date or statement to highlight its records on the timeline; click a record to light up the statements that cite it. Choose **Rule-based** or **LLM**; **Summarize selected period** asks the LLM about just the dragged period.
 - **Course:** a dated chronology built directly from the records, with no AI (conditions, periods outside range, visits, notes, medications, annotations).
 - **List:** tables of the same data, including a Conditions tab.
-- **Handover:** an I-PASS draft (Starmer et al., NEJM 2014) built from the checked statements; the clinician edits and exports it. Severity and recheck suggestions come from the latest lab results only (not vitals) and are not clinical advice. Edits are not saved after a reload.
+- **Handover:** an I-PASS draft (Starmer et al., NEJM 2014) built from the checked statements; the clinician edits and exports it. The clinician can also mark records on the timeline and include those highlights in the handover text. Severity and recheck suggestions come from the latest lab results only (not vitals) and are not clinical advice. Edits and highlights are not saved after a reload.
 - **Belief network:** a small Bayesian network with node monitors. See below.
 - **Annotations:** Note, Concern, Question, To do or Ruled out, attached to a record, a period or the whole chart. Saved in this browser only; downloadable as JSON.
 
