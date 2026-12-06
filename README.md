@@ -8,6 +8,10 @@ An HCI + AI + healthcare course prototype. It lets a clinician review a patient 
 
 <img src="patient-timeline-explorer-qr.png" alt="QR code for the public demo" width="240">
 
+**Optional hosted LLM demo (separate from GitHub Pages):** A Render Blueprint is provided in `render.yaml`. In Render, create a **New Blueprint Instance** connected to this repository, then supply `PTX_API_KEY` (Gemini by default) and a strong private `PTX_DEMO_CODE` when prompted. Never put either secret in GitHub, this repository, or a QR code. Share the hosted service URL and access code through separate channels. The existing GitHub Pages URL and QR remain a static fallback with rule-based summaries; they are not changed by this deployment.
+
+The hosted endpoint asks for the private code in the browser and keeps it in that browser tab's session storage. The server limits LLM calls to 25 per UTC day per running process (configurable up to 100). This is a small demo guard, not a billing guarantee: process restarts reset the counter, so also set a provider-side spending/quota limit. Render's free service can sleep when idle. To use a different provider, change `PROVIDER` in Render to the matching value (`groq`, `openrouter`, or `anthropic`) and supply that provider's key as `PTX_API_KEY`. A custom endpoint needs the existing `CUSTOM_BASE_URL` configuration and is not set up by this Blueprint.
+
 ## Quick start
 1. In a terminal inside this folder: `python3 server.py` (Windows: `py server.py`). Needs Python 3.8+ only, no installs. Your browser opens at http://127.0.0.1:8000.
    Opening `index.html` directly also works for everything except the LLM button.

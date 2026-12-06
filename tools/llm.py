@@ -29,8 +29,10 @@ def config():
     if prov not in PROVIDERS: return dict(provider=prov, ready=False, error=f"Unknown PROVIDER '{prov}'. Use one of: {', '.join(PROVIDERS)}.")
     base, keyvar, prefs, bad = PROVIDERS[prov]
     if prov == "custom": base = env("CUSTOM_BASE_URL")
-    key = env(keyvar) if keyvar else ""
-    if keyvar and not key: return dict(provider=prov, ready=False, error=f"PROVIDER is {prov} but {keyvar} is empty in .env.")
+    # Hosted deployments can use one provider-neutral secret name. Local .env
+    # provider-specific keys continue to take precedence.
+    key = (env(keyvar) or env("PTX_API_KEY")) if keyvar else ""
+    if keyvar and not key: return dict(provider=prov, ready=False, error=f"PROVIDER is {prov} but no {keyvar} or PTX_API_KEY is configured.")
     if prov == "custom" and not base: return dict(provider=prov, ready=False, error="PROVIDER=custom needs CUSTOM_BASE_URL in .env.")
     return dict(provider=prov, ready=True, base=base, key=key, model=env("MODEL") or ("mock-model" if prov == "mock" else ""), prefs=prefs, bad=bad)
 def http(url, headers, body=None, timeout=120):

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: patient-timeline-explorer-llm
+    runtime: python
+    plan: free
+    buildCommand: python -c "print('No third-party dependencies required')"
+    startCommand: python server.py --no-browser
+    healthCheckPath: /api/status
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PROVIDER
+        value: gemini
+      - key: PTX_API_KEY
+        sync: false
+      - key: PTX_REQUIRE_DEMO_CODE
+        value: "true"
+      - key: PTX_DEMO_CODE
+        sync: false
+      - key: PTX_LLM_DAILY_LIMIT
+        value: "25"
